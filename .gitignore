@@ -1,0 +1,20 @@
+# Vagrant
+.vagrant/
+*.log
+
+# Sensitive files
+*.token
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# Editor files
+*.swp
+*.swo
+.vscode/
+.idea/
